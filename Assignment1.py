@@ -56,5 +56,5 @@ def SUM_Average(A, B ,C):
     average = total / 3
     return total, average
 
-result = SUM_Average(5, 10, 15)
+result = SUM_Average(5, 10, 30)
 print(result)
